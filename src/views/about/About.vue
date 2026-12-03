@@ -47,7 +47,7 @@ const memInfo = ref([
   },
   {
     name: '@小严awa',
-    title: '副董事长、BridgeEngine总工程师',
+    title: '副董事长、软件开发组部长、XJ380副总工程师',
     image: '/about/members/rainy101112.jpg',
     achievements: [
       'XINGJI工作室副董事长，ViudiraTech核心成员',
@@ -56,10 +56,10 @@ const memInfo = ref([
   },
   {
     name: '@VOID2913',
-    title: 'XJ380副总工程师',
+    title: 'XJ380副总工程师&顾问',
     image: '/about/members/void.jpg',
     achievements: [
-      'XJ380副总工程师',
+      'XJ380高级工程师',
       '操作系统领域大佬，曾一周内纯手搓速通现代操作系统，B站同名可以去看看'
     ]
   },
@@ -68,13 +68,13 @@ const memInfo = ref([
     title: 'XJ380开发者',
     image: '/about/members/xiaoyi.jpg',
     achievements: [
-      'XJ380开发者',
+      'XJ380高级工程师',
       'CoolPotOS开发者'
     ]
   },
   {
     name: '@min0911',
-    title: 'XJ380副总工程师',
+    title: 'XJ380高级工程师&顾问',
     image: '/about/members/void.jpg',
     achievements: [
       'XJ380副总工程师',
@@ -83,7 +83,7 @@ const memInfo = ref([
   },
   {
     name: '@code-cube',
-    title: 'XJ380开发者',
+    title: 'XJ380高级工程师',
     image: '/about/members/codecube.jpg',
     achievements: [
       'XJ380开发组核心成员',
