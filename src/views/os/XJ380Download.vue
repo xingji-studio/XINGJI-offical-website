@@ -16,13 +16,11 @@ useHead({
 type SystemDownload = { name: string; type: string; url: string }
 const versions = ref<{ version: string; downloads?: SystemDownload[] }[]>([
   {
-    version: '1.0.0 - 即将上线 Comming Soon',
-    // downloads: [
-    //   { name: '中文安装介质', type: 'iso文件', url: '#' },
-    //   { name: '英文安装介质', type: 'iso文件', url: '#' },
-    //   { name: '中文虚拟硬盘', type: 'vhd文件', url: '#' },
-    //   { name: '英文虚拟硬盘', type: 'vhd文件', url: '#' }
-    // ]
+    version: '1.0.0 · 2026/12/17',
+    downloads: [
+      { name: '安装介质（多语言）', type: 'iso文件', url: '#' },
+      // { name: '英文安装介质', type: 'iso文件', url: '#' },
+    ]
   }
 ])
 

@@ -14,7 +14,7 @@ const menuItems = [
   { name: '首页', link: '/' },
   { name: '操作系统', link: '/os/xj380' },
   { name: '软件作品', link: '/software' },
-  { name: 'XDC2025', link: 'https://www.bilibili.com/video/BV1y1HKzaEPJ/' },
+  { name: 'XDC2027', link: 'https://www.bilibili.com/video/BV1Pmm2zCEWv/' },
   { name: '关于我们', link: '/about' },
   { name: '招贤纳士', link: '/join' },
   { name: '开源软件', link: '/open-source' },
