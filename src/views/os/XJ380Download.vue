@@ -18,7 +18,7 @@ const versions = ref<{ version: string; downloads?: SystemDownload[] }[]>([
   {
     version: '1.0.0 · 2026/12/17',
     downloads: [
-      { name: '安装介质（多语言）', type: 'iso文件', url: '#' },
+      { name: '安装介质（多语言）', type: 'iso文件', url: 'https://uc.xingjisoft.com/download/xj380' },
       // { name: '英文安装介质', type: 'iso文件', url: '#' },
     ]
   }
